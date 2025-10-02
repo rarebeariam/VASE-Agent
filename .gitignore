@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Checkpoints & Logs
+checkpoints/
+logs/
+*.pth
+*.pt
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# Reports
+performance_report*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local

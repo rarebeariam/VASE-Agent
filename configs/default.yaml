@@ -1,0 +1,32 @@
+# VASE-Agent Default Configuration
+
+environment:
+  state_dim: 10
+  action_dim: 10
+  seed: 42
+
+network:
+  latent_dim: 16
+  hidden_dim: 64
+  skill_dim: 8
+
+training:
+  gamma: 0.99
+  tau: 0.005
+  learning_rate_policy: 0.001
+  learning_rate_critic: 0.001
+  batch_size: 64
+
+rewards:
+  lambda_extrinsic: 1.0
+  lambda_curiosity: 0.1
+  lambda_novelty: 0.01
+  lambda_skill: 0.1
+
+her:
+  k_her: 4
+  strategy: "future"
+
+buffer:
+  buffer_size: 50000
+  min_buffer_size: 1000
